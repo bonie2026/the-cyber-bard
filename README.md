@@ -2,8 +2,6 @@
 
 **An interactive installation in which a visitor's approach gathers scattered points of light into a short poem written in the visual language of code.**
 
-Peiwei Li · PC1 (Physical Computing) Midterm Project · 2026
-
 ▶️ **Video documentation:** https://www.youtube.com/watch?v=QXXJXS7oSsI
 
 ![The Cyber-Bard demo: points of light gather into a code poem as a hand approaches, then scatter](docs/media/demo.gif)
