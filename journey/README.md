@@ -12,7 +12,7 @@ How The Cyber-Bard developed, from a street-poet encounter to two working versio
 |---|---|---|---|
 | ≈ Summer 2026 | Street poet near Tate Modern | Initial inspiration | [research](../research/#1-starting-point-the-street-poet) |
 | ≈ Oct 2026 | Concept: *Terminal Monologue* → machine-poet | Idea: visitor speaks, machine writes in code | sketches below |
-| ≈ Oct 2026 | Arduino + MAX7219 dot matrix | 9 drafts: sound → touch → touch + buzzer | [01_max7219_arduino](01_max7219_arduino/) |
+| Oct 2026 | Arduino + MAX7219 dot matrix | 9 drafts: sound → touch → touch + buzzer; midterm report submitted 23 Oct | [01_max7219_arduino](01_max7219_arduino/) · [report](../docs/PC1_Midterm_Report.pdf) |
 | ≈ Oct–Nov 2026 | p5.js screen prototypes | 5×5 dot font, microphone-driven poem reveal | [02_p5js_prototypes](02_p5js_prototypes/) |
 | 24–25 Nov 2026 | First flip-dot attempt (Bright-Tech panel) | Panel powered, but no reliable control | [03_flipdot_first_attempt](#03--first-flip-dot-attempt-24-25-nov-2026) |
 | 24–25 Nov 2026 | Switch to HUB75 + ESP32 | First display test, "hello" misaligned | [04_hub75_first_version](04_hub75_first_version/) |
@@ -49,7 +49,9 @@ Early concept *Terminal Monologue*: voice energy reduced to system states, hex c
 | ![](images/sketches/sketch_02.jpg) | ![](images/sketches/sketch_05.jpg) |
 | Hardware map: p5.js, Wi-Fi, port, sensors | Version 2 sketch: wall-mounted display with sensor |
 
-## 02 — Arduino + MAX7219 (≈ Oct 2026) → [`01_max7219_arduino/`](01_max7219_arduino/)
+## 02 — Arduino + MAX7219 (Oct 2026) → [`01_max7219_arduino/`](01_max7219_arduino/)
+
+Documented in the [midterm project report](../docs/PC1_Midterm_Report.pdf) (23 Oct 2026), which framed the work as *machine-native poetry*: rule-bound Python syntax fragments rather than imitated human language. Its stated risk was static or grounding causing false touches, with a mechanical arcade button as the backup.
 
 First physical tests on an Arduino Uno with a 4-in-1 MAX7219 8×8 LED matrix, drawing Python-like symbols (`def`, `for`, `if`, `=`, `:`, `()`).
 
