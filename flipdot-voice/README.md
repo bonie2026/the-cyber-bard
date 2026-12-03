@@ -36,7 +36,7 @@ I looked at Morse code as a way to write every letter in just two marks: a machi
 
 ### Particle states
 
-After the [HUB75 version](../hub75-particles/), I tried to carry its particle idea across: a letter breaking apart into scattered discs, like the LED particles drifting away. The sign could jump from a letter to a scatter, but because its controller only accepts text in its own fonts, not individual discs, it could not show the gradual gathering and dispersing that made the particles work. Controlling single discs would need another way of driving the panel (see [modification-options.md](../hardware-notes/brightdot/modification-options.md)).
+After the [HUB75 version](../hub75-particles/), I tried to carry its particle idea across: a letter breaking apart into scattered discs, like the LED particles drifting away. The ultrasonic sensor's distance set how scattered the dots were ([`brightdot_scatter`](firmware/pico/brightdot_scatter/)). The sign could jump from a letter to a scatter, but because its controller only accepts text in its own fonts, not individual discs, it could not show the gradual gathering and dispersing that made the particles work. Controlling single discs would need another way of driving the panel (see [modification-options.md](../hardware-notes/brightdot/modification-options.md)).
 
 ![A large letter on the flip-dot sign, then the same panel as a scatter of discs](images/sign_scatter_sequence.jpg)
 
@@ -44,7 +44,7 @@ After the [HUB75 version](../hub75-particles/), I tried to carry its particle id
 
 ### Input from a web page
 
-The plan before the sign worked was a Python web page where visitors would speak or type their word on a phone (see [journey §09](../journey/)). For now the word is typed into the Arduino IDE Serial Monitor, the simplest route to the Pico. The web page is kept as a next step.
+The plan before the sign worked was a Python web page where visitors would speak or type their word on a phone, and the laptop would write a code poem around it ([`web-plan/`](web-plan/)). For now the word is typed into the Arduino IDE Serial Monitor, the simplest route to the Pico. The web page is kept as a next step.
 
 ### Baconian cipher: the chosen form
 
@@ -105,6 +105,15 @@ Getting the sign to respond took most of the development time. Its controller on
 
 - Bring the input closer to the street poet's encounter: let visitors speak or type their word from a phone instead of sitting at a laptop and a programming tool.
 - Explore other ways of driving the panel that give control over individual discs (see [modification-options.md](../hardware-notes/brightdot/modification-options.md)).
+
+## Files
+
+```
+research-process.md                  how the sign was made to work: debugging log (Nov – Dec 2026)
+web-plan/poem_server.py              phone web page + rule-based code poem (plan, not used in the final version)
+firmware/pico/brightdot_scatter/     Pico sketch: text, font and mode tests, scatter (particle attempt)
+images/                              photos and GIFs of the sign
+```
 
 ## Status
 
