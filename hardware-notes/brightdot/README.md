@@ -1,6 +1,6 @@
 # Re-driving a Bright-Tech BrightDot flip-dot sign
 
-Notes from getting a reclaimed Bright-Tech Developments flip-dot sign (BD20/14, controller 2716PAC, driver 2719PAB) to show text again without its original host system. There is very little about these signs online; I hope this saves someone time.
+Notes from getting a reclaimed Bright-Tech Developments flip-dot sign (BD20/14, controller 2716PAC, driver 2719PAB) to show text again without its original host system. There is very little about these signs online; I hope this adds one more footprint to the [prior work](#prior-work-the-footsteps-this-builds-on) below.
 
 > Measured on my own sign. Check yours with a multimeter before connecting anything.
 
@@ -34,7 +34,24 @@ Notes from getting a reclaimed Bright-Tech Developments flip-dot sign (BD20/14, 
 
 `pico_brightdot_test/`: minimal sketch that sends one line of text to address 1.
 
-## References
+## Prior work: the footsteps this builds on
 
-- robjen, *Bright-Tech-Flip-Dot* (GitHub) and wiki. https://github.com/robjen/Bright-Tech-Flip-Dot
-- Further flip-dot projects: see [research §5](../../research/#5-technical-references).
+Very few people have documented these signs. These are the projects that made this one possible; please visit and credit them.
+
+### Bright-Tech signs specifically
+
+- **[robjen / Bright-Tech-Flip-Dot](https://github.com/robjen/Bright-Tech-Flip-Dot)** · [wiki](https://github.com/robjen/Bright-Tech-Flip-Dot/wiki)
+  Reverse-engineers the protocol of old Bright-Tech flip-dot displays by trial and error, from a pair bought on eBay and later an original controller. **The main public source for these signs, and where to start.**
+- **[Matt's Code: flip-dot posts](https://mattscode.com/category/flip-dot/)**
+  The starting point robjen credits: the first posts look at the messages sent to the sign; later ones build custom driver electronics and run Tetris on the dots ([FlipDotTetris](https://github.com/MattsGitCode/FlipDotTetris)).
+
+### Other flip-dot displays
+
+- **[mcer12 / Flippity210](https://github.com/mcer12/Flippity210)**: open control board and Adafruit-GFX library for BUSE BS210/BS110 bus displays, controlled over I2C like an OLED.
+- **[RobsyRocket / Flip-The-Dot](https://github.com/RobsyRocket/Flip-The-Dot)**: wiring and code for driving a 1995 Lawo 28×13 bus display from a microcontroller.
+- **[RobsyRocket / Lawo-28x16-Flip-Dot-Matrix-with-LED](https://github.com/RobsyRocket/Lawo-28x16-Flip-Dot-Matrix-with-LED)**: wiring diagram and documentation for a Lawo 28×16 matrix with LED backlighting (FP2800A drivers).
+- **[Flipdot Bad Apple (2026)](https://codeberg.org/generallyokay/pages/src/branch/main/flipdot-bad-apple-2026.md)** and **[Damow.net: Fun with flip-dot displays](https://damow.net/fun-with-flip-dot-displays/)**: write-ups of driving flip-dots for animation.
+
+> **Name clash:** [Velleman / K2400-BrightDot-Clock](https://github.com/Velleman/K2400-BrightDot-Clock) is firmware for Velleman's *BrightDot* clock kit, a different product from Bright-Tech Developments' signs.
+
+More flip-dot projects, articles and videos: [research §5](../../research/#5-technical-references).
