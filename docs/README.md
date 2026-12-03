@@ -2,7 +2,6 @@
 
 | File | What it is |
 |---|---|
-| [`PC1_Midterm_Report.pdf`](PC1_Midterm_Report.pdf) | Midterm project report (23 Oct 2026): idea, how it works, components, weekly plan, risks. Covers the Arduino + MAX7219 prototype stage |
-| [`midterm_proposal.md`](midterm_proposal.md) | Ideas explored before the report, concept and prototype wiring (transcribed from notes) |
+| [`midterm_report.md`](midterm_report.md) | Midterm project report (23 Oct 2026, Arduino + MAX7219 stage): idea, ideas explored, how it works, components and wiring, weekly plan, risks. Links to the submitted PDF |
 
 For the full development record see [journey/](../journey/).
