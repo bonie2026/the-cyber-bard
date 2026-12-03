@@ -167,3 +167,9 @@ Input is a phone web page (keyboard dictation) → laptop → Pico over USB. Poe
 3. **Use observable tests.** Power, USB recognition, serial output, alignment and received values each say something different about what works.
 4. **Hardware is not neutral.** Switching from flip-dot to HUB75 changed the work from sound to light; returning to flip-dot changes it again (see [research §2.3](../research/#23-materiality-the-platform-shapes-the-work)).
 5. **Keep unresolved experiments visible.** The failed first flip-dot attempt is the reason the flip-dot version exists.
+
+---
+
+## Earlier write-up (PDF)
+
+[Process_Journey.pdf](Process_Journey.pdf) is a longer working draft of this journey (3 Dec 2026), with a chronological log, a technical appendix and a date-confidence register. It covers the project up to the finished HUB75 version and was written before the flip-dot sign worked, so its flip-dot sections describe the unresolved first attempt. For what happened next, see §07–§09 above.
