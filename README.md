@@ -4,7 +4,7 @@ A machine-poet that writes short poems in the visual language of code, in respon
 
 ▶️ Video documentation (HUB75 version): https://www.youtube.com/watch?v=QXXJXS7oSsI
 
-![The Cyber-Bard in three forms: p5.js showcase, HUB75 particles, flip-dot](images/cover_three_versions.jpg)
+![The Cyber-Bard in three forms: p5.js showcase, HUB75 particles, flip-dot](images/3in1%202.jpg)
 
 *Left to right: the p5.js showcase projected in a gallery, the HUB75 particle version with its ultrasonic sensor, and the Bright-Tech flip-dot sign.*
 
