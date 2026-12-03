@@ -11,7 +11,7 @@ How The Cyber-Bard developed, from a street-poet encounter to two working versio
 | When | Stage | Outcome | Folder / evidence |
 |---|---|---|---|
 | ≈ Summer 2026 | Street poet near Tate Modern | Initial inspiration | [research](../research/#1-starting-point-the-street-poet) |
-| ≈ Oct 2026 | Concept: the machine-poet | Idea: visitor speaks, machine writes in code | [midterm report](../docs/midterm_report.md), sketches below |
+| ≈ Oct 2026 | Concept: *Terminal Monologue* → the machine-poet | Idea: visitor speaks, machine writes in code | [midterm report](../docs/midterm_report.md), sketches below |
 | Oct 2026 | Arduino + MAX7219 dot matrix | 9 drafts: sound → touch → touch + buzzer; midterm report submitted 23 Oct | [max7219_arduino](max7219_arduino/) · [report](../docs/midterm_report.md) |
 | ≈ Oct–Nov 2026 | p5.js showcase | Mic and camera read the visitor's mood; code poem on a dot grid | [p5js-showcase](../p5js-showcase/) |
 | 24–25 Nov 2026 | First flip-dot attempt (Bright-Tech panel) | Panel powered, but no reliable control | [03_flipdot_first_attempt](#04--first-flip-dot-attempt-24-25-nov-2026) |
@@ -38,7 +38,9 @@ Initial research questions:
 3. How can the mechanism that displays text become part of the artwork?
 4. What is lost or gained when a mechanical display is replaced by a digital one?
 
-## 01 — Concept: the machine-poet (≈ Oct 2026)
+## 01 — Concept: from *Terminal Monologue* to the machine-poet (≈ Oct 2026)
+
+The very first artist statement, [*Terminal Monologue: A Poetics of Non-Human Language*](../docs/artist_statement_early.md), imagined a machine that refuses to "understand" human feeling: a visitor confides in it, and it reduces their voice energy to system states, memory addresses, hex codes and hardware errors (`SEGFAULT`, `*EOF*`), shown with a cool, industrial flip-dot aesthetic and the magnetic click of each flipping dot. The p5.js showcase still carries traces of this (`DATA: 0XFACE JOY`, `0XDEAD SLEEP`).
 
 In the midterm idea exploration ([midterm report](../docs/midterm_report.md)), the chosen idea was: *a small white box in the gallery; visitors tell it a few words; it listens, thinks and writes a poem in machine language, shown on a CRT screen or a large flip-dot board.* Old display technologies were chosen because, like the street poets, they feel out of step with the present: handmade, non-functional, quietly obsolete.
 
