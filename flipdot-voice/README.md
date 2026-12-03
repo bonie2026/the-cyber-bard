@@ -29,9 +29,10 @@ The earlier versions wrote in code-like fragments (`if near:`, `let d = ~`, `*`,
 
 I looked at Morse code as a way to write every letter in just two marks: a machine language people half-recognise. On the sign, though, a Morse letter is only one to four marks, so each change flipped just four or five discs on a large panel and left the rest of it dark. It did not make use of what the display can do, so I did not take it further.
 
-<img src="images/sign_morse_test.jpg" width="360" alt="Flip-dot sign showing a Morse code test: a few dashes and dots across a mostly dark panel">
-
-*A Morse code test: a few dashes and dots on a mostly dark panel.*
+| | |
+|---|---|
+| <img src="images/sign_morse_test.jpg" width="300" alt="Flip-dot sign showing a Morse code test"> | <img src="images/sign_morse_test.gif" width="420" alt="Morse code test running on the flip-dot sign"> |
+| Morse code test: a few dashes and dots on a mostly dark panel | The Morse test running (2× speed) |
 
 ### Particle states
 
@@ -54,6 +55,10 @@ The Baconian cipher, devised by Francis Bacon, writes every letter as a group of
 - **Fixed length, no separators.** Every letter has the same length, so each new screen is one letter and nothing else is needed to read it.
 - **Still decodable.** A viewer sees only a rhythm of marks, but the poem can be recovered, which keeps the gap between machine language and human reading open rather than closed.
 - **It slows reading down.** One letter at a time, with the discs turning between them, gives each letter an audible pause the LED version never had.
+
+<img src="images/sign_binary_test.gif" width="420" alt="Five-character binary codes on the flip-dot sign">
+
+*Testing five-character codes on the sign, starting from binary (`01011`), on the way to the `>` and `"` version (2× speed).*
 
 ## How it works
 
