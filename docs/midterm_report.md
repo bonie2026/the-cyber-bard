@@ -3,8 +3,6 @@
 **Exploring posthumanism and machine-native poetry through interactive hardware**
 Physical Computing · submitted 23 October 2026 · stage: Arduino + MAX7219 prototype
 
-📄 Submitted version (PDF): [PC1_Midterm_Report.pdf](PC1_Midterm_Report.pdf)
-
 ---
 
 ## The idea and target audience

@@ -20,12 +20,12 @@ The project has been built in three forms. They share the concept but differ in 
 
 | | [1 · p5.js showcase](p5js-showcase/) | [2 · HUB75 particles](hub75-particles/) | [3 · Flip-dot voice](flipdot-voice/) |
 |---|---|---|---|
-| Status | Idea showcase (Oct 2026) | Complete (PC1 midterm, Nov 2026) | In progress (Dec 2026) |
-| Built with | p5.js in the browser, no Arduino IDE | Arduino IDE | Arduino IDE + laptop script |
-| Input | Microphone energy and camera movement | Visitor's distance (ultrasonic sensor) | A word the visitor speaks into a phone |
-| Poem | Two-line code poem picked from the visitor's detected mood | Four pre-written code poems | Rule-based code poem built around the visitor's word |
+| Status | Idea showcase (Oct 2026) | Complete (PC1 midterm, Nov 2026) | Working (Dec 2026) |
+| Built with | p5.js in the browser, no Arduino IDE | Arduino IDE | Arduino IDE (Raspberry Pi Pico) |
+| Input | Microphone energy and camera movement | Visitor's distance (ultrasonic sensor) | A word the visitor types into the Serial Monitor |
+| Poem | Two-line code poem picked from the visitor's detected mood | Four pre-written code poems | Three-line rule-based poem opening with the visitor's word, encoded in a Baconian cipher of `>` and `"` |
 | Display | Simulated dot-matrix grid on screen or projection | 64 × 32 HUB75 RGB LED matrix | Bright-Tech BrightDot flip-dot sign |
-| Hardware | Laptop, webcam, microphone | 2 × ESP32, HC-SR04, Wi-Fi/UDP | Phone web page → laptop → Raspberry Pi Pico board → RS485 → sign |
+| Hardware | Laptop, webcam, microphone | 2 × ESP32, HC-SR04, Wi-Fi/UDP | Laptop → Raspberry Pi Pico RS485 board → sign's original controller |
 | Character | Screen sketch of the idea, with a synthesised flip-dot click | Light, drifting particles that gather into text | Audible, mechanical flipping, closer to the street poet's typewriter |
 
 ## Repository map
@@ -36,9 +36,9 @@ The project has been built in three forms. They share the concept but differ in 
 | [research/](research/) | The reading behind the work: electronic and code poetry, constraint-based writing, the materiality of computing platforms. Also news, artworks and technical references. |
 | [p5js-showcase/](p5js-showcase/) | Direction 1: the idea showcase that runs in the browser. |
 | [hub75-particles/](hub75-particles/) | Direction 2: the finished HUB75 version. Firmware, wiring, build photos. |
-| [flipdot-voice/](flipdot-voice/) | Direction 3: the flip-dot version (in progress). |
+| [flipdot-voice/](flipdot-voice/) | Direction 3: the flip-dot version. A visitor's word becomes a cipher poem on the sign. |
 | [hardware-notes/](hardware-notes/) | Notes on re-driving the Bright-Tech BrightDot sign, for anyone with the same panel. |
-| [docs/](docs/) | Reports and proposal (PDF). |
+| [docs/](docs/) | Midterm report and early artist statement. |
 | [images/](images/) | Cover image. |
 
 ## Credits and references

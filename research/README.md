@@ -2,17 +2,6 @@
 
 Reading, artworks, news and technical sources behind The Cyber-Bard, gathered from my reading notes (Sep–Dec 2026). Each section says why it matters to the project.
 
-## Research at a glance
-
-| Strand | Question it answers for the project | Where it shows up |
-|---|---|---|
-| [Street poet](#1-starting-point-the-street-poet) | What kind of encounter is the work? | The visitor offers something; the machine writes in front of them |
-| [Machine and code poetry](#21-machine-generated-and-code-poetry) | What does a machine's own poem look like? | Code-like fragments (`if near:`, `{sleep}`) built by rules |
-| [Text as a machine](#22-the-text-as-a-machine-reader-author-system) | How much can the visitor shape the poem? | Distance (HUB75) vs. a spoken word (flip-dot) |
-| [Materiality](#23-materiality-the-platform-shapes-the-work) | Why does the display matter so much? | Flip-dot → HUB75 → flip-dot: sound became light, then sound again |
-| [Obsolete display aesthetics](#6-visual-research) | What should the machine look and sound like? | Dot-matrix grids, CRT and public-information signs |
-| [Flip-dot technical sources](#5-technical-references) | How do you make an old sign run again? | [hardware-notes/brightdot](../hardware-notes/brightdot/) |
-
 Entries marked *(check)* were taken from my notes without a full citation and need verifying before they go into a report.
 
 ---
