@@ -33,7 +33,7 @@ When a user interacts with the system, the machine bypasses traditional translat
 
 ### Code tests
 
-Both versions are in [`journey/01_max7219_arduino/`](../journey/01_max7219_arduino/).
+Both versions are in [`journey/max7219_arduino/`](../journey/max7219_arduino/).
 
 - **Version 1:** on touch, each of the four 8×8 matrices shows a random Python-like symbol, with a 2 kHz, 35 ms buzzer tick. Untouched, a single waiting line is shown.
 - **Version 2:** the same symbols in a rule-based sequence (`(poeticStep + d) % 6`), so each touch advances a shifting "machine syntax" across the four displays.

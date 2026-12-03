@@ -1,4 +1,4 @@
-# v1 — HUB75 particles
+# HUB75 particles
 
 The finished midterm version (PC1, Nov 2026). A visitor's approach gathers drifting points of light into a short code poem on a 64 × 32 LED matrix; when they leave, the words disperse.
 

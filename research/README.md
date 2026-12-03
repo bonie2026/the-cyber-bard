@@ -20,7 +20,7 @@ Entries marked *(check)* were taken from my notes without a full citation and ne
 The lineage the Cyber-Bard's "poems in machine language" belong to: writing produced by rules, chance and computation rather than by a single author's hand.
 
 - Lutz, T. (1959) 'Stochastische Texte', *augenblick*, 4(1), pp. 3–9.
-  One of the first computer-generated poems: vocabulary from Kafka's *The Castle* recombined by probabilistic rules on a Zuse Z22. The direct ancestor of v2's rule-based poem around a visitor's word.
+  One of the first computer-generated poems: vocabulary from Kafka's *The Castle* recombined by probabilistic rules on a Zuse Z22. The direct ancestor of the flip-dot version's rule-based poem around a visitor's word.
 - Gysin, B. *Statement on the Cut-Up Method and Permutated Poems.* *(check: source and year)*
   Cut-up and permutation as a method: text cut apart and recombined to release new meaning. Gysin's claim that "writing is fifty years behind painting".
 - Queneau, R. (1961) *Cent mille milliards de poèmes.* Paris: Gallimard.
@@ -32,7 +32,7 @@ The lineage the Cyber-Bard's "poems in machine language" belong to: writing prod
 
 ### 2.2 The text as a machine: reader, author, system
 
-How much a visitor can shape a poem when the system decides what is possible. This frames both versions: in v1 the visitor's body controls timing; in v2 the visitor supplies a word, but the rules decide what can be said around it.
+How much a visitor can shape a poem when the system decides what is possible. This frames the versions: in the HUB75 version the visitor's body controls timing; in the flip-dot version the visitor supplies a word, but the rules decide what can be said around it.
 
 - Aarseth, E.J. (1997) *Cybertext: Perspectives on Ergodic Literature.* Baltimore: Johns Hopkins University Press.
   A text can be a machine that the reader must operate for reading to happen.

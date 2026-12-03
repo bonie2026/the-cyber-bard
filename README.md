@@ -2,7 +2,7 @@
 
 A machine-poet that writes short poems in the visual language of code, in response to the person standing in front of it.
 
-▶️ Video documentation (v1, HUB75): https://www.youtube.com/watch?v=QXXJXS7oSsI
+▶️ Video documentation (HUB75 version): https://www.youtube.com/watch?v=QXXJXS7oSsI
 
 ## Concept
 
@@ -10,31 +10,33 @@ The project began with the street poets near Tate Modern, who type a poem on the
 
 The work asks what it might mean to meet a machine as a poet when its response is shaped by rules, distance and the physical behaviour of a display.
 
-## Two directions
+## Three directions
 
-The project has been built in two forms. They share the concept but differ in input, display, hardware and code, so each lives in its own folder and can be run on its own.
+The project has been built in three forms. They share the concept but differ in input, display, tools and code, so each lives in its own folder and can be run on its own.
 
-| | [v1 — HUB75 particles](v1-hub75-particles/) | [v2 — Flip-dot voice](v2-flipdot-voice/) |
-|---|---|---|
-| Status | Complete (PC1 midterm, Nov 2026) | In progress (Dec 2026) |
-| Input | Visitor's distance (ultrasonic sensor) | A word the visitor speaks into a phone |
-| Poem | Four pre-written code poems | Rule-based code poem built around the visitor's word |
-| Display | 64 × 32 HUB75 RGB LED matrix | Bright-Tech BrightDot flip-dot sign |
-| Hardware | 2 × ESP32, HC-SR04, Wi-Fi/UDP | Phone web page → laptop → Raspberry Pi Pico board → RS485 → sign |
-| Character | Light, drifting particles that gather into text | Audible, mechanical flipping, closer to the street poet's typewriter |
+| | [1 · p5.js showcase](p5js-showcase/) | [2 · HUB75 particles](hub75-particles/) | [3 · Flip-dot voice](flipdot-voice/) |
+|---|---|---|---|
+| Status | Idea showcase (Oct–Nov 2026) | Complete (PC1 midterm, Nov 2026) | In progress (Dec 2026) |
+| Built with | p5.js in the browser, no Arduino IDE | Arduino IDE | Arduino IDE + laptop script |
+| Input | Microphone energy and camera movement | Visitor's distance (ultrasonic sensor) | A word the visitor speaks into a phone |
+| Poem | Two-line code poem picked from the visitor's detected mood | Four pre-written code poems | Rule-based code poem built around the visitor's word |
+| Display | Simulated dot-matrix grid on screen or projection | 64 × 32 HUB75 RGB LED matrix | Bright-Tech BrightDot flip-dot sign |
+| Hardware | Laptop, webcam, microphone | 2 × ESP32, HC-SR04, Wi-Fi/UDP | Phone web page → laptop → Raspberry Pi Pico board → RS485 → sign |
+| Character | Screen sketch of the idea, with a synthesised flip-dot click | Light, drifting particles that gather into text | Audible, mechanical flipping, closer to the street poet's typewriter |
 
 ## Repository map
 
 ```
 research/              background research: academic sources, news, artworks, technical references
 journey/               process journey: timeline, early experiments, sketches and process photos
-v1-hub75-particles/    finished HUB75 version: firmware, wiring, build photos
-v2-flipdot-voice/      flip-dot version (in progress)
+p5js-showcase/         p5.js idea showcase that runs in the browser
+hub75-particles/       finished HUB75 version: firmware, wiring, build photos
+flipdot-voice/         flip-dot version (in progress)
 hardware-notes/        notes on re-driving the Bright-Tech BrightDot sign, for anyone with the same panel
 docs/                  reports and proposal (PDF)
 ```
 
-- **Start with [journey/](journey/)** to see how the project moved from a street-poet encounter, through touch-sensor and p5.js prototypes and a first failed flip-dot attempt, to the HUB75 version and back to flip-dot.
+- **Start with [journey/](journey/)** to see how the project moved from a street-poet encounter, through a touch-sensor prototype, the p5.js showcase and a first failed flip-dot attempt, to the HUB75 version and back to flip-dot.
 - **[research/](research/)** collects the reading behind the work: electronic and code poetry, constraint-based writing, and the materiality of computing platforms.
 
 ## Credits and references

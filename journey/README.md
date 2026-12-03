@@ -12,13 +12,13 @@ How The Cyber-Bard developed, from a street-poet encounter to two working versio
 |---|---|---|---|
 | ≈ Summer 2026 | Street poet near Tate Modern | Initial inspiration | [research](../research/#1-starting-point-the-street-poet) |
 | ≈ Oct 2026 | Concept: the machine-poet | Idea: visitor speaks, machine writes in code | [midterm report](../docs/midterm_report.md), sketches below |
-| Oct 2026 | Arduino + MAX7219 dot matrix | 9 drafts: sound → touch → touch + buzzer; midterm report submitted 23 Oct | [01_max7219_arduino](01_max7219_arduino/) · [report](../docs/midterm_report.md) |
-| ≈ Oct–Nov 2026 | p5.js screen prototypes | 5×5 dot font, microphone-driven poem reveal | [02_p5js_prototypes](02_p5js_prototypes/) |
-| 24–25 Nov 2026 | First flip-dot attempt (Bright-Tech panel) | Panel powered, but no reliable control | [03_flipdot_first_attempt](#03--first-flip-dot-attempt-24-25-nov-2026) |
-| 24–25 Nov 2026 | Switch to HUB75 + ESP32 | First display test, "hello" misaligned | [04_hub75_first_version](04_hub75_first_version/) |
-| 25–30 Nov 2026 | Ultrasonic sensor, two-ESP32 UDP system, particles | **v1 finished** (PC1 midterm) | [v1-hub75-particles](../v1-hub75-particles/) |
+| Oct 2026 | Arduino + MAX7219 dot matrix | 9 drafts: sound → touch → touch + buzzer; midterm report submitted 23 Oct | [max7219_arduino](max7219_arduino/) · [report](../docs/midterm_report.md) |
+| ≈ Oct–Nov 2026 | p5.js showcase | Mic and camera read the visitor's mood; code poem on a dot grid | [p5js-showcase](../p5js-showcase/) |
+| 24–25 Nov 2026 | First flip-dot attempt (Bright-Tech panel) | Panel powered, but no reliable control | [03_flipdot_first_attempt](#04--first-flip-dot-attempt-24-25-nov-2026) |
+| 24–25 Nov 2026 | Switch to HUB75 + ESP32 | First display test, "hello" misaligned | [hub75_first_version](hub75_first_version/) |
+| 25–30 Nov 2026 | Ultrasonic sensor, two-ESP32 UDP system, particles | **HUB75 version finished** (PC1 midterm) | [hub75-particles](../hub75-particles/) |
 | 2 Dec 2026 | Flip-dot again, via a Pico RS485 board | **Sign shows text** ("HELLO") | [hardware-notes/brightdot](../hardware-notes/brightdot/) |
-| Dec 2026 → | Voice word → rule-based poem → flip-dot | **v2 in progress** | [v2-flipdot-voice](../v2-flipdot-voice/) |
+| Dec 2026 → | Voice word → rule-based poem → flip-dot | **Flip-dot version in progress** | [flipdot-voice](../flipdot-voice/) |
 
 ---
 
@@ -49,7 +49,7 @@ In the midterm idea exploration ([midterm report](../docs/midterm_report.md)), t
 | ![](images/sketches/sketch_02.jpg) | ![](images/sketches/sketch_05.jpg) |
 | Hardware map: p5.js, Wi-Fi, port, sensors | Version 2 sketch: wall-mounted display with sensor |
 
-## 02 — Arduino + MAX7219 (Oct 2026) → [`01_max7219_arduino/`](01_max7219_arduino/)
+## 02 — Arduino + MAX7219 (Oct 2026) → [`max7219_arduino/`](max7219_arduino/)
 
 Documented in the [midterm project report](../docs/midterm_report.md) (23 Oct 2026), which framed the work as *machine-native poetry*: rule-bound Python syntax fragments rather than imitated human language. Its stated risk was static or grounding causing false touches, with a mechanical arcade button as the backup.
 
@@ -66,16 +66,16 @@ Wiring: MAX7219 DIN → D11, CS → D10, CLK → D13; touch SIG → D2; buzzer �
 | ![](images/process/process_01.jpg) | ![](images/process/process_05.jpg) |
 | Circuit: Arduino, MAX7219 matrix, touch sensor, buzzer | Draft code with the 8×8 symbol font |
 
-## 03 — p5.js prototypes (≈ Oct–Nov 2026) → [`02_p5js_prototypes/`](02_p5js_prototypes/)
+## 03 — p5.js showcase (≈ Oct–Nov 2026) → [`p5js-showcase/`](../p5js-showcase/)
 
-Screen sketches to test the poem itself before committing to hardware: a 5×5 dot font, small libraries of code-poem fragments, and microphone energy controlling when lines appear. A projected mock-up tested the scale of the text in a dark room.
+The first full showcase of the idea, built in p5.js and run in the browser, without the Arduino IDE. The microphone and webcam read the visitor's energy and movement and classify a mood (calm, excited, melancholy); pressing the spacebar writes a two-line code poem from that mood's pool, letter by letter on a 5×5 dot grid, with a synthesised flip-dot click. A projected version tested the scale of the text in a dark room. Each sketch is an iteration; see [`p5js-showcase/`](../p5js-showcase/).
 
 | | |
 |---|---|
 | ![](images/process/p5js_voice_prototype_screenshot.jpg) | ![](images/process/process_10.jpg) |
 | Prototype UI: "click or spacebar to record voice & flip matrix" | Projected mock-up of the dot-matrix poem at gallery scale |
 
-## 03 — First flip-dot attempt (24–25 Nov 2026)
+## 04 — First flip-dot attempt (24–25 Nov 2026)
 
 A reclaimed **Bright-Tech Developments BD20/14** flip-dot sign (controller 2716PAC, driver 2719PAB) was chosen for its mechanical movement and sound: each change of a letter becomes an audible action, like a typewriter key.
 
@@ -94,7 +94,7 @@ No single root cause was established in time. To keep the interaction moving, th
 | ![](images/process/process3.jpg) | ![](images/process/process_12.jpg) |
 | Bench setup with the sign and the bench power supply | Controller board |
 
-## 04 — HUB75 + ESP32, first version (24–25 Nov 2026) → [`04_hub75_first_version/`](04_hub75_first_version/)
+## 05 — HUB75 + ESP32, first version (24–25 Nov 2026) → [`hub75_first_version/`](hub75_first_version/)
 
 A 64 × 32 HUB75 RGB matrix driven by an ESP32 with the ESP32-HUB75-MatrixPanel-DMA library. The first "hello" test rendered with the two lines misaligned, which led to checking panel dimensions, pin mapping and text coordinates.
 
@@ -114,7 +114,7 @@ Artistically this was not a one-to-one replacement:
 | ![](images/process/process2.jpg) | ![](images/process/process_14.jpg) |
 | Early bench tests | Panel unboxed with power and data cables |
 
-## 05 — Sensing, two boards and particles (25–30 Nov 2026) → [`v1-hub75-particles/`](../v1-hub75-particles/)
+## 06 — Sensing, two boards and particles (25–30 Nov 2026) → [`hub75-particles/`](../hub75-particles/)
 
 - **Presence instead of a button.** An HC-SR04 ultrasonic sensor measures the visitor's distance; the number is never shown, it is an invisible control signal. A resistor divider protects the ESP32 from the 5 V ECHO line.
 - **Two ESP32s over Wi-Fi/UDP (port 4210).** Sensing and display could be tested separately and placed independently in the space.
@@ -122,13 +122,13 @@ Artistically this was not a one-to-one replacement:
 
 This became the finished midterm version (video in the main README).
 
-## 06 — Back to flip-dot (2 Dec 2026) → [`hardware-notes/brightdot/`](../hardware-notes/brightdot/)
+## 07 — Back to flip-dot (2 Dec 2026) → [`hardware-notes/brightdot/`](../hardware-notes/brightdot/)
 
 With a Raspberry Pi Pico-based RS485 board made by a board designer I know, the sign finally displayed text: address `1` (DIP switch 1 on), 9600 baud, font `0xA7`, "HELLO" across the top rows. The last fault was a mis-soldered B wire on the RS485 side.
 
-## 07 — v2: a word from the visitor (Dec 2026 →) → [`v2-flipdot-voice/`](../v2-flipdot-voice/)
+## 08 — Flip-dot voice: a word from the visitor (Dec 2026 →) → [`flipdot-voice/`](../flipdot-voice/)
 
-My worry: audiences may not understand a poem written purely in code symbols, and distance alone gives them little to say. v2 brings back the street poet's exchange:
+My worry: audiences may not understand a poem written purely in code symbols, and distance alone gives them little to say. This version brings back the street poet's exchange:
 
 > The visitor says a word → a code poem is built around that word → it appears chunk by chunk on the flip-dot sign.
 
@@ -142,7 +142,7 @@ Input is a phone web page (keyboard dictation) → laptop → Pico over USB. Poe
 2. **Break the system into testable parts.** Sensor, display and network were each tested alone before being combined.
 3. **Use observable tests.** Power, USB recognition, serial output, alignment and received values each say something different about what works.
 4. **Hardware is not neutral.** Switching from flip-dot to HUB75 changed the work from sound to light; returning to flip-dot changes it again (see [research §2.3](../research/#23-materiality-the-platform-shapes-the-work)).
-5. **Keep unresolved experiments visible.** The failed first flip-dot attempt is the reason v2 exists.
+5. **Keep unresolved experiments visible.** The failed first flip-dot attempt is the reason the flip-dot version exists.
 
 ## Still to document
 

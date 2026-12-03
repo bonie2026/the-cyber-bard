@@ -1,10 +1,10 @@
-# v2 — Flip-dot voice *(in progress)*
+# Flip-dot voice *(in progress)*
 
 The visitor says a word. The machine builds a short code poem around it and writes it, chunk by chunk, on a Bright-Tech BrightDot flip-dot sign. Every change is heard as well as seen: the discs click over like typewriter keys, closer to the street poet who started the project.
 
-## Why a second version
+## Why this version
 
-- v1 responded only to distance. The visitor had no way to *give* the machine anything, which the street poet's exchange depends on.
+- The HUB75 version responded only to distance. The visitor had no way to *give* the machine anything, which the street poet's exchange depends on.
 - Poems made only of code symbols risk being unreadable to an audience. Building the poem around the visitor's own word gives them a way in.
 - The flip-dot sign, abandoned in November, now works (see [hardware-notes/brightdot](../hardware-notes/brightdot/)).
 
