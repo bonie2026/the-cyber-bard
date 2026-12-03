@@ -4,6 +4,10 @@ A machine-poet that writes short poems in the visual language of code, in respon
 
 ▶️ Video documentation (HUB75 version): https://www.youtube.com/watch?v=QXXJXS7oSsI
 
+![The Cyber-Bard in three forms: p5.js showcase, HUB75 particles, flip-dot](images/cover_three_versions.jpg)
+
+*Left to right: the p5.js showcase projected in a gallery, the HUB75 particle version with its ultrasonic sensor, and the Bright-Tech flip-dot sign.*
+
 ## Concept
 
 The project began with the street poets near Tate Modern, who type a poem on the spot for any passer-by who stops and offers a subject. The Cyber-Bard imagines a machine that takes over the poet's role and answers in its own language: fragments that look like code (`if near:`, `let d = ~`, `*`, `>`). They suggest conditions, movement and transformation without being executable programs.
@@ -34,6 +38,7 @@ hub75-particles/       finished HUB75 version: firmware, wiring, build photos
 flipdot-voice/         flip-dot version (in progress)
 hardware-notes/        notes on re-driving the Bright-Tech BrightDot sign, for anyone with the same panel
 docs/                  reports and proposal (PDF)
+images/                cover image
 ```
 
 - **Start with [journey/](journey/)** to see how the project moved from a street-poet encounter, through a touch-sensor prototype, the p5.js showcase and a first failed flip-dot attempt, to the HUB75 version and back to flip-dot.
