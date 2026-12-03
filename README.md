@@ -30,19 +30,16 @@ The project has been built in three forms. They share the concept but differ in 
 
 ## Repository map
 
-```
-research/              background research: academic sources, news, artworks, technical references
-journey/               process journey: timeline, early experiments, sketches and process photos
-p5js-showcase/         p5.js idea showcase that runs in the browser
-hub75-particles/       finished HUB75 version: firmware, wiring, build photos
-flipdot-voice/         flip-dot version (in progress)
-hardware-notes/        notes on re-driving the Bright-Tech BrightDot sign, for anyone with the same panel
-docs/                  reports and proposal (PDF)
-images/                cover image
-```
-
-- **Start with [journey/](journey/)** to see how the project moved from a street-poet encounter, through a touch-sensor prototype, the p5.js showcase and a first failed flip-dot attempt, to the HUB75 version and back to flip-dot.
-- **[research/](research/)** collects the reading behind the work: electronic and code poetry, constraint-based writing, and the materiality of computing platforms.
+| Folder | What's inside |
+|---|---|
+| [journey/](journey/) | **Start here.** How the project moved from a street-poet encounter, through a touch-sensor prototype, the p5.js showcase and a first failed flip-dot attempt, to the HUB75 version and back to flip-dot. Timeline, sketches, process photos. |
+| [research/](research/) | The reading behind the work: electronic and code poetry, constraint-based writing, the materiality of computing platforms. Also news, artworks and technical references. |
+| [p5js-showcase/](p5js-showcase/) | Direction 1: the idea showcase that runs in the browser. |
+| [hub75-particles/](hub75-particles/) | Direction 2: the finished HUB75 version. Firmware, wiring, build photos. |
+| [flipdot-voice/](flipdot-voice/) | Direction 3: the flip-dot version (in progress). |
+| [hardware-notes/](hardware-notes/) | Notes on re-driving the Bright-Tech BrightDot sign, for anyone with the same panel. |
+| [docs/](docs/) | Reports and proposal (PDF). |
+| [images/](images/) | Cover image. |
 
 ## Credits and references
 
