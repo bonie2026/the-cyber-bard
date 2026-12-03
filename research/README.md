@@ -1,0 +1,116 @@
+# Background research
+
+Reading, artworks, news and technical sources behind The Cyber-Bard, gathered from my reading notes (Sep–Dec 2026). Each section says why it matters to the project.
+
+Entries marked *(check)* were taken from my notes without a full citation and need verifying before they go into a report.
+
+---
+
+## 1. Starting point: the street poet
+
+- Wright, T. (2022) 'Strangers, poetry and Luke Davis', *Medium*, 5 May. https://medium.com/@tash.wright/poetic-moments-with-luke-davis-c5a56dbe52b7
+  Case study of a typewriter street poet. The model for the encounter the installation borrows: a stranger offers a subject, the poet writes in front of them.
+
+---
+
+## 2. Academic sources
+
+### 2.1 Machine-generated and code poetry
+
+The lineage the Cyber-Bard's "poems in machine language" belong to: writing produced by rules, chance and computation rather than by a single author's hand.
+
+- Lutz, T. (1959) 'Stochastische Texte', *augenblick*, 4(1), pp. 3–9.
+  One of the first computer-generated poems: vocabulary from Kafka's *The Castle* recombined by probabilistic rules on a Zuse Z22. The direct ancestor of v2's rule-based poem around a visitor's word.
+- Gysin, B. *Statement on the Cut-Up Method and Permutated Poems.* *(check: source and year)*
+  Cut-up and permutation as a method: text cut apart and recombined to release new meaning. Gysin's claim that "writing is fifty years behind painting".
+- Queneau, R. (1961) *Cent mille milliards de poèmes.* Paris: Gallimard.
+  Ten sonnets whose lines recombine into 10¹⁴ poems. All possible poems still come from material the author designed.
+- Oulipo (1960s–). Constraint-based writing (lipograms, N+7).
+  The rule is part of the work, not a tool behind it. Relevant to the fixed vocabulary and grammar of the code poems.
+- Parrish, A. (2018) *A Gutenberg Poetry Corpus.* https://github.com/aparrish/gutenberg-poetry-corpus *(check)*
+  A contemporary poet-programmer building poems from large public-domain text corpora.
+
+### 2.2 The text as a machine: reader, author, system
+
+How much a visitor can shape a poem when the system decides what is possible. This frames both versions: in v1 the visitor's body controls timing; in v2 the visitor supplies a word, but the rules decide what can be said around it.
+
+- Aarseth, E.J. (1997) *Cybertext: Perspectives on Ergodic Literature.* Baltimore: Johns Hopkins University Press.
+  A text can be a machine that the reader must operate for reading to happen.
+- Eco, U. (1989) *The Open Work.* Translated by A. Cancogni. Cambridge, MA: Harvard University Press. (First published 1962.)
+  "Works in movement": a structure designed to allow many realisations.
+- Barthes, R. (1967) 'The Death of the Author', *Aspen*, 5–6.
+  Meaning moves from author to reader. In my notes: the author may lose control over meaning while keeping control over the system.
+- Landow, G.P. (1992) *Hypertext: The Convergence of Contemporary Critical Theory and Technology.* Baltimore: Johns Hopkins University Press.
+  Navigation is not the same as control: the reader chooses paths, but someone decided which links exist.
+
+### 2.3 Materiality: the platform shapes the work
+
+Why the display matters so much in this project. Moving from flip-dot to HUB75 changed the work's character (sound became light), and moving back to flip-dot changes it again.
+
+- Bogost, I. and Montfort, N. (2009) 'Platform Studies: Frequently Questioned Answers', *Digital Arts and Culture 2009*, UC Irvine.
+  Study how the hardware and software system enables and constrains what can be made, not only the output.
+- Montfort, N. and Bogost, I. (2009) *Racing the Beam: The Atari Video Computer System.* Cambridge, MA: MIT Press.
+  Shows how the material limits of a platform become active elements of expression. Guiding question for this project: *how can the material constraints of computational platforms become active elements of artistic expression?*
+- Chun, W.H.K. (2011) *Programmed Visions: Software and Memory.* Cambridge, MA: MIT Press.
+  Source code does not explain the whole system; the more legible an interface, the more it hides. Relevant to showing code-like text that is not executable.
+- McLuhan, M. (1964) *Understanding Media: The Extensions of Man.* New York: McGraw-Hill.
+  "The medium is the message": a medium changes experience regardless of content.
+- Simondon, G. (1958) *Du mode d'existence des objets techniques.* Paris: Aubier.
+  Technical objects as part of their environment, not neutral tools.
+
+---
+
+## 3. Artworks and artists
+
+- Stan VanDerBeek, *Poem Field No. 1* (1967), computer-animated poem film made with Ken Knowlton. https://film-makerscoop.com/catalogue/stan-vanderbeek-poem-field-no-1
+  Early text-as-pixels animation: words built from a grid, close to the dot-matrix language of this project.
+- Casey Reas on the history of generative art, part 1. https://www.lerandom.art/editorial/reas-history-1
+- Sam Winston, *Dog Ear* (2011, Ugly Duckling Presse) and *7 Days*.
+  Found and visual poetry; language as material.
+- Liu Cixin, 《诗云》*Cloud of Poems* (short story, 1997) *(check year)*
+  A machine that writes every possible poem but cannot recognise a good one. A useful counterpoint to the idea of a machine-poet.
+- Olia Lialina, *My Boyfriend Came Back from the War* (1996) and JODI (https://wwwwwwwww.jodi.org/). Net art in which the browser's own structure becomes the poem.
+- Electronic poetry forms noted for reference: kinetic/visual poetry, hypertext poetry, generative/code poetry, VR/AR poetry. Shared traits: multimedia, kinetic and temporal text, interaction and generation, and *untranslatability to print* (the work stops existing if printed).
+
+---
+
+## 4. News and online articles
+
+- Hackaday (2026) 'Enormous fluid simulation on flip-dots is also enormous amount of work', 27 September. https://hackaday.com/2026/09/27/enormous-fluid-simulation-on-flip-dots-is-also-enormous-amount-of-work/
+- Hackster.io News, 'Bringing flip-dot displays into the 21st century'. https://www.hackster.io/news/bringing-flip-dot-displays-into-the-21st-century-4cbc186d6f35 *(check date)*
+- Damow.net, 'Fun with flip-dot displays'. https://damow.net/fun-with-flip-dot-displays/
+- 'Flipdot Bad Apple' (2026), Codeberg. https://codeberg.org/generallyokay/pages/src/branch/main/flipdot-bad-apple-2026.md
+- Flip-dot studios and products: https://flipdots.cargo.site/ · https://flipdisc.io/
+
+---
+
+## 5. Technical references
+
+### Flip-dot
+- robjen, *Bright-Tech-Flip-Dot* (GitHub) and wiki. https://github.com/robjen/Bright-Tech-Flip-Dot — the main public source on Bright-Tech panels. See also https://www.mattscode.com/
+- RobsyRocket, *Lawo-28x16-Flip-Dot-Matrix-with-LED* and *Flip-The-Dot*. https://github.com/RobsyRocket/Lawo-28x16-Flip-Dot-Matrix-with-LED · https://github.com/RobsyRocket/Flip-The-Dot
+- mcer12, *Flippity210*. https://github.com/mcer12/Flippity210
+- Kiesgen, flip-dot display project. https://me.kiesgen.eu/flip_dot_display/
+- Community threads: [r/arduino flipdot display](https://www.reddit.com/r/arduino/comments/1rcs8dc/flipdot_display/) · [r/esp8266 "them flippin dots"](https://www.reddit.com/r/esp8266/comments/12xtzmv/them_flippin_dots_what_a_project_this_was_d/) · [r/esp8266 public transport flipdot](https://www.reddit.com/r/esp8266/comments/112utjm/public_transport_flipdot_display_with_esp8266/)
+- Videos: [flip-dot demo 1](https://www.youtube.com/watch?v=S49xp0_x2yE) · [flip-dot demo 2](https://www.youtube.com/watch?v=LdOJ1DQzEUg) · [Tetris on a flip-dot display](https://www.youtube.com/watch?v=HEyXIuE9vfc)
+
+### HUB75 / graphics
+- mrcodetastic, *ESP32-HUB75-MatrixPanel-DMA*. https://github.com/mrcodetastic/ESP32-HUB75-MatrixPanel-DMA
+- Adafruit, *Adafruit GFX Library: GFXcanvas16 Class Reference*. https://adafruit.github.io/Adafruit-GFX-Library/html/class_g_f_xcanvas16.html
+
+---
+
+## 6. Visual references (`images/`)
+
+| File | What it is |
+|---|---|
+| `research_02.jpg` | Concrete/typewriter poem on Turing machines ("Machines are slaves") |
+| `research_03.jpg` | *Hypermedia Systems* cover: code keywords used as a visual texture |
+| `research_05.jpg` | CRT monitors and retro screens, display-mood board |
+| `research_06.jpg` | Obsolete personal electronics (Walkman, calculators, pagers) |
+| `research_07.jpg` | Casio calculator watch vs Apple Watch: how "cool tech" changes |
+| `research_08.jpg` | Transparent and neon objects, retro-tech aesthetic |
+| `research_09.jpg` | Search board of flip-dot and dot-matrix displays |
+| `research_10.jpg` | Close-up of a flip-disc module beside an LED matrix |
+
+Images are collected references from the web for study only; rights belong to their owners.
