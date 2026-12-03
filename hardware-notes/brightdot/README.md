@@ -8,8 +8,9 @@ Notes from getting a reclaimed Bright-Tech Developments flip-dot sign (BD20/14, 
 
 | Setting | Value |
 |---|---|
+| Sign power | 24 V |
 | Interface | RS485 into the sign's original controller |
-| Driver board | Raspberry Pi Pico-based RS485 board (*Workplace Anxiety V0-Eth-LED-DMX*) |
+| Driver board | Raspberry Pi Pico-based RS485 board (*Workplace Anxiety V0-Eth-LED-DMX*), lent by the HatchLab |
 | Sign address | `1` (DIP switch 1 ON) |
 | Baud rate | 9600 |
 | Font | `0xA7`: about 5 characters fit ("HELLO"), on the top rows only |
@@ -28,6 +29,7 @@ Notes from getting a reclaimed Bright-Tech Developments flip-dot sign (BD20/14, 
 - **Power is not control.** The sign powered up long before it could be controlled.
 - **Check the address first.** The controller only answers to its DIP-switch address.
 - **Check every solder joint on the RS485 side.** The last fault was a mis-soldered B wire.
+- **Get the schematic and trace every line.** Asking the board's designer for the schematic, then checking each pad-to-pin connection with a multimeter, is what finally found the fault. The full process: [flipdot-voice/research-process.md](../../flipdot-voice/research-process.md).
 - **USB troubleshooting (Nov 2026):** the computer saw a USB device but the Arduino IDE showed no port; a new cable and the Earle Philhower RP2040 core did not fix it at the time.
 
 ## Code *(to add)*

@@ -2,6 +2,17 @@
 
 Reading, artworks, news and technical sources behind The Cyber-Bard, gathered from my reading notes (Sep–Dec 2026). Each section says why it matters to the project.
 
+## Research at a glance
+
+| Strand | Question it answers for the project | Where it shows up |
+|---|---|---|
+| [Street poet](#1-starting-point-the-street-poet) | What kind of encounter is the work? | The visitor offers something; the machine writes in front of them |
+| [Machine and code poetry](#21-machine-generated-and-code-poetry) | What does a machine's own poem look like? | Code-like fragments (`if near:`, `{sleep}`) built by rules |
+| [Text as a machine](#22-the-text-as-a-machine-reader-author-system) | How much can the visitor shape the poem? | Distance (HUB75) vs. a spoken word (flip-dot) |
+| [Materiality](#23-materiality-the-platform-shapes-the-work) | Why does the display matter so much? | Flip-dot → HUB75 → flip-dot: sound became light, then sound again |
+| [Obsolete display aesthetics](#6-visual-research) | What should the machine look and sound like? | Dot-matrix grids, CRT and public-information signs |
+| [Flip-dot technical sources](#5-technical-references) | How do you make an old sign run again? | [hardware-notes/brightdot](../hardware-notes/brightdot/) |
+
 Entries marked *(check)* were taken from my notes without a full citation and need verifying before they go into a report.
 
 ---
@@ -30,6 +41,10 @@ The lineage the Cyber-Bard's "poems in machine language" belong to: writing prod
 - Parrish, A. (2018) *A Gutenberg Poetry Corpus.* https://github.com/aparrish/gutenberg-poetry-corpus *(check)*
   A contemporary poet-programmer building poems from large public-domain text corpora.
 
+<img src="images/research_02.jpg" width="360" alt="Typewriter concrete poem about the Turing machine">
+
+*A typewriter/concrete poem on the Turing machine, ending "Machines are slaves". Two things I took from it: the page as a grid of characters (exactly the logic of a dot-matrix display), and a poem that talks* about *machines in the voice of a machine manual. The Cyber-Bard flips this: the machine is the one writing.*
+
 ### 2.2 The text as a machine: reader, author, system
 
 How much a visitor can shape a poem when the system decides what is possible. This frames the versions: in the HUB75 version the visitor's body controls timing; in the flip-dot version the visitor supplies a word, but the rules decide what can be said around it.
@@ -57,6 +72,10 @@ Why the display matters so much in this project. Moving from flip-dot to HUB75 c
   "The medium is the message": a medium changes experience regardless of content.
 - Simondon, G. (1958) *Du mode d'existence des objets techniques.* Paris: Aubier.
   Technical objects as part of their environment, not neutral tools.
+
+<img src="images/research_03.jpg" width="320" alt="Hypermedia Systems book cover made of code keywords">
+
+*The* Hypermedia Systems *cover: code keywords (`HX-GET`, `200 OK`, `404`) used as pure visual texture. Code can be read as an image before it is read as instructions, which is how most gallery visitors will meet the Cyber-Bard's poems.*
 
 ---
 
@@ -94,23 +113,34 @@ Why the display matters so much in this project. Moving from flip-dot to HUB75 c
 - Community threads: [r/arduino flipdot display](https://www.reddit.com/r/arduino/comments/1rcs8dc/flipdot_display/) · [r/esp8266 "them flippin dots"](https://www.reddit.com/r/esp8266/comments/12xtzmv/them_flippin_dots_what_a_project_this_was_d/) · [r/esp8266 public transport flipdot](https://www.reddit.com/r/esp8266/comments/112utjm/public_transport_flipdot_display_with_esp8266/)
 - Videos: [flip-dot demo 1](https://www.youtube.com/watch?v=S49xp0_x2yE) · [flip-dot demo 2](https://www.youtube.com/watch?v=LdOJ1DQzEUg) · [Tetris on a flip-dot display](https://www.youtube.com/watch?v=HEyXIuE9vfc)
 
+| | |
+|---|---|
+| ![](images/research_09.jpg) | ![](images/research_10.jpg) |
+| Search board of flip-dot and dot-matrix displays I collected while looking for a panel | A flip-disc module beside an LED matrix: the same grid, two completely different materials (moving discs vs. light) |
+
+This comparison became the central question of the hardware journey: the HUB75 LED panel could show the same grid of letters, but not the sound and physical movement of the discs (see [journey §05](../journey/)).
+
 ### HUB75 / graphics
 - mrcodetastic, *ESP32-HUB75-MatrixPanel-DMA*. https://github.com/mrcodetastic/ESP32-HUB75-MatrixPanel-DMA
 - Adafruit, *Adafruit GFX Library: GFXcanvas16 Class Reference*. https://adafruit.github.io/Adafruit-GFX-Library/html/class_g_f_xcanvas16.html
 
 ---
 
-## 6. Visual references (`images/`)
+## 6. Visual research
 
-| File | What it is |
+A mood board for what the machine should look and sound like. The common thread is **displays and devices that have fallen out of step with the present**: once the height of "cool technology", now slow, mechanical or obsolete. That is the same feeling as the street poet with a typewriter, and it is why the project keeps returning to an old flip-dot sign rather than a modern screen.
+
+| | |
 |---|---|
-| `research_02.jpg` | Concrete/typewriter poem on Turing machines ("Machines are slaves") |
-| `research_03.jpg` | *Hypermedia Systems* cover: code keywords used as a visual texture |
-| `research_05.jpg` | CRT monitors and retro screens, display-mood board |
-| `research_06.jpg` | Obsolete personal electronics (Walkman, calculators, pagers) |
-| `research_07.jpg` | Casio calculator watch vs Apple Watch: how "cool tech" changes |
-| `research_08.jpg` | Transparent and neon objects, retro-tech aesthetic |
-| `research_09.jpg` | Search board of flip-dot and dot-matrix displays |
-| `research_10.jpg` | Close-up of a flip-disc module beside an LED matrix |
+| ![](images/research_05.jpg) | ![](images/research_06.jpg) |
+| **CRT monitors and retro screens.** A CRT was the other candidate display in the midterm idea; the curved glass and scanlines make the screen itself visible as an object. | **Obsolete personal electronics** (Walkman, calculators, pagers). Each had one job and a very physical interface: buttons, clicks, small segmented displays. |
+| ![](images/research_07.jpg) | ![](images/research_08.jpg) |
+| **Casio calculator watch vs. Apple Watch.** What counts as "cool tech" keeps changing; the older object now reads as charming precisely because it is limited. | **Transparent and neon objects.** Retro-tech that shows its insides, like a flip-dot sign that shows each disc turning. |
+
+**What this meant for the design**
+
+- Prefer a display whose *mechanism* is visible or audible.
+- Keep the type blocky and grid-based (5×5 font in p5.js, `0xA7` font on the flip-dot), not smooth modern typography.
+- Let limitation be part of the character: few characters per line, slow reveal, audible clicks.
 
 Images are collected references from the web for study only; rights belong to their owners.

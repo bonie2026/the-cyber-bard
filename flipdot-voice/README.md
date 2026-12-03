@@ -6,7 +6,7 @@ The visitor says a word. The machine builds a short code poem around it and writ
 
 - The HUB75 version responded only to distance. The visitor had no way to *give* the machine anything, which the street poet's exchange depends on.
 - Poems made only of code symbols risk being unreadable to an audience. Building the poem around the visitor's own word gives them a way in.
-- The flip-dot sign, abandoned in November, now works (see [hardware-notes/brightdot](../hardware-notes/brightdot/)).
+- The flip-dot sign, abandoned in November, now works (see [hardware-notes/brightdot](../hardware-notes/brightdot/) and the [debugging log](research-process.md)).
 
 ## How it works
 
@@ -24,6 +24,7 @@ Phone web page            Laptop                          Pico RS485 board      
 ## Files *(to add)*
 
 ```
+research-process.md   how the sign was made to work: debugging log (Nov – 2 Dec 2026)
 web/             phone page that sends the word
 relay/           laptop script: word → poem → serial commands
 firmware/pico/   Pico sketch: USB serial → RS485 → sign

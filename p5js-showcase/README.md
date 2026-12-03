@@ -20,7 +20,7 @@ Examples from the poem pools (latest sketch):
 
 ## Running it
 
-Open a sketch's `index.html` in a browser (or paste `sketch.js` into the [p5.js editor](https://editor.p5js.org/)). Click once to start audio, and allow microphone and camera access. In `sketch_5`, press the spacebar to write a poem.
+GitHub shows the code but does not run it. To see a sketch working, download the repository (or the sketch folder) and open its `index.html` in a browser, or open a sketch's `index.html` in a browser (or paste `sketch.js` into the [p5.js editor](https://editor.p5js.org/)). Click once to start audio, and allow microphone and camera access. In `sketch_5`, press the spacebar to write a poem.
 
 p5.js 1.9.4 and p5.sound load from a CDN, so an internet connection is needed.
 
@@ -28,8 +28,8 @@ p5.js 1.9.4 and p5.sound load from a CDN, so an internet connection is needed.
 
 | Folder | Iteration |
 |---|---|
-| `sketch_3/` | Microphone energy decides the mood; the webcam image of the visitor is drawn in dots on the same grid as the text |
-| `sketch_4/` | Adds webcam movement and staged machine "cognition" states; centred lines and smoothly flowing symbols |
-| `sketch_5/` | Latest: larger mood-based poem pools, spacebar to write, synthesised flip-dot click |
+| [`sketch_3/`](sketch_3/) | Microphone energy decides the mood; the webcam image of the visitor is drawn in dots on the same grid as the text |
+| [`sketch_4/`](sketch_4/) | Adds webcam movement and staged machine "cognition" states; centred lines and smoothly flowing symbols |
+| [`sketch_5/`](sketch_5/) | Latest: larger mood-based poem pools, spacebar to write, synthesised flip-dot click |
 
-The process behind this stage is in [journey §03](../journey/#03--p5js-showcase-oct-nov-2026).
+The process behind this stage is in [journey §03](../journey/).

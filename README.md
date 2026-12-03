@@ -41,6 +41,8 @@ docs/                  reports and proposal (PDF)
 
 ## Credits and references
 
+Special thanks to **Robert and Ewan**, lecturer and technician at the **Goldsmiths Computational Arts HatchLab**, for their generous help with the flip-dot hardware research and soldering: lending the Pico RS485 board, working through the sign's documentation with me, and supporting the hands-on debugging that finally made it show text.
+
 The flip-dot work stands on people who documented these old signs before me, above all [robjen's Bright-Tech-Flip-Dot](https://github.com/robjen/Bright-Tech-Flip-Dot) and [Matt's Code](https://mattscode.com/category/flip-dot/). See [prior work](hardware-notes/brightdot/#prior-work-the-footsteps-this-builds-on) for the full list.
 
 Full reference lists are in [research/README.md](research/README.md). Hardware libraries used are credited in each version's README.

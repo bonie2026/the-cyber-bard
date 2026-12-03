@@ -14,10 +14,11 @@ How The Cyber-Bard developed, from a street-poet encounter to two working versio
 | ≈ Oct 2026 | Concept: *Terminal Monologue* → the machine-poet | Idea: visitor speaks, machine writes in code | [midterm report](../docs/midterm_report.md), sketches below |
 | Oct 2026 | Arduino + MAX7219 dot matrix | 9 drafts: sound → touch → touch + buzzer; midterm report submitted 23 Oct | [max7219_arduino](max7219_arduino/) · [report](../docs/midterm_report.md) |
 | ≈ Oct–Nov 2026 | p5.js showcase | Mic and camera read the visitor's mood; code poem on a dot grid | [p5js-showcase](../p5js-showcase/) |
-| 24–25 Nov 2026 | First flip-dot attempt (Bright-Tech panel) | Panel powered, but no reliable control | [03_flipdot_first_attempt](#04--first-flip-dot-attempt-24-25-nov-2026) |
-| 24–25 Nov 2026 | Switch to HUB75 + ESP32 | First display test, "hello" misaligned | [hub75_first_version](hub75_first_version/) |
+| ≈ Nov 2026 (from reading week) | First flip-dot attempt (Bright-Tech panel bought on eBay) | Over a week of trying: panel powered, but no reliable control | [§04](#04--first-flip-dot-attempt--nov-2026) |
+| 24–25 Nov 2026 | HUB75 + ESP32 as plan B | First display test, "hello" misaligned | [hub75_first_version](hub75_first_version/) |
 | 25–30 Nov 2026 | Ultrasonic sensor, two-ESP32 UDP system, particles | **HUB75 version finished** (PC1 midterm) | [hub75-particles](../hub75-particles/) |
-| 2 Dec 2026 | Flip-dot again, via a Pico RS485 board | **Sign shows text** ("HELLO") | [hardware-notes/brightdot](../hardware-notes/brightdot/) |
+| ≈ late Nov 2026 | Flip-dot again, with HatchLab support and a Pico RS485 board | Sign understood better (24 V, RS485), still no control | [§07](#07--back-to-flip-dot-with-the-hatchlab--late-nov-2026) |
+| 2 Dec 2026 | A weekend of tracing every connection | **Sign shows text** ("HELLO") | [debugging log](../flipdot-voice/research-process.md) · [hardware-notes/brightdot](../hardware-notes/brightdot/) |
 | Dec 2026 → | Voice word → rule-based poem → flip-dot | **Flip-dot version in progress** | [flipdot-voice](../flipdot-voice/) |
 
 ---
@@ -72,22 +73,21 @@ Wiring: MAX7219 DIN → D11, CS → D10, CLK → D13; touch SIG → D2; buzzer �
 
 The first full showcase of the idea, built in p5.js and run in the browser, without the Arduino IDE. The microphone and webcam read the visitor's energy and movement and classify a mood (calm, excited, melancholy); pressing the spacebar writes a two-line code poem from that mood's pool, letter by letter on a 5×5 dot grid, with a synthesised flip-dot click. A projected version tested the scale of the text in a dark room. Each sketch is an iteration; see [`p5js-showcase/`](../p5js-showcase/).
 
-| | |
-|---|---|
-| ![](images/process/p5js_voice_prototype_screenshot.jpg) | ![](images/process/process_10.jpg) |
-| Prototype UI: "click or spacebar to record voice & flip matrix" | Projected mock-up of the dot-matrix poem at gallery scale |
+![Projected mock-up of the dot-matrix poem at gallery scale](images/process/process_10.jpg)
 
-## 04 — First flip-dot attempt (24–25 Nov 2026)
+*Projected mock-up of the dot-matrix poem at gallery scale.*
 
-A reclaimed **Bright-Tech Developments BD20/14** flip-dot sign (controller 2716PAC, driver 2719PAB) was chosen for its mechanical movement and sound: each change of a letter becomes an audible action, like a typewriter key.
+## 04 — First flip-dot attempt (≈ Nov 2026)
 
-What happened (dates are when the troubleshooting was recorded):
+While researching I kept finding people online who had rescued old flip-dot signs and made them run again (see [prior work](../hardware-notes/brightdot/#prior-work-the-footsteps-this-builds-on)). Around the midterm reading week I became a little obsessed with the sound of these displays: the clatter of hundreds of small discs turning over at once. So I bought a reclaimed **Bright-Tech Developments BD20/14** sign (controller 2716PAC, driver 2719PAB) on eBay and set out to convert it. Its appeal was exactly that mechanical movement and sound: each change of a letter becomes an audible action, like a typewriter key.
+
+What happened (the troubleshooting notes were written up on 24–25 Nov):
 
 - The panel could be **powered**, but power is not control. The original controller could not be driven reliably from the development setup.
 - The computer recognised a USB device but the Arduino IDE showed no usable serial port; a different cable and the Earle Philhower RP2040 board package did not fix it.
 - The controller, its small display, the DIP-switch address and an automatic address-scanning test were examined, along with the RS485 interface.
 
-No single root cause was established in time. To keep the interaction moving, the project switched to HUB75, keeping flip-dot as the direction to return to.
+I had underestimated how hard re-driving a mechanical sign would be: after more than a week I still had no method that worked, and no single root cause.
 
 | | |
 |---|---|
@@ -96,7 +96,9 @@ No single root cause was established in time. To keep the interaction moving, th
 | ![](images/process/process3.jpg) | ![](images/process/process_12.jpg) |
 | Bench setup with the sign and the bench power supply | Controller board |
 
-## 05 — HUB75 + ESP32, first version (24–25 Nov 2026) → [`hub75_first_version/`](hub75_first_version/)
+## 05 — HUB75 + ESP32 as plan B (24–25 Nov 2026) → [`hub75_first_version/`](hub75_first_version/)
+
+With the course deadline approaching, I could not wait for the flip-dot sign. I needed another way to present the work, so I bought a HUB75 LED panel as plan B, keeping flip-dot as the direction to return to.
 
 A 64 × 32 HUB75 RGB matrix driven by an ESP32 with the ESP32-HUB75-MatrixPanel-DMA library. The first "hello" test rendered with the two lines misaligned, which led to checking panel dimensions, pin mapping and text coordinates.
 
@@ -111,12 +113,12 @@ Artistically this was not a one-to-one replacement:
 
 | | |
 |---|---|
-| ![](images/process/process_07.jpg) | ![](images/process/process_08.jpg) |
-| HUB75 panel and cables | ESP32 on the HUB75 adapter |
 | ![](images/process/process2.jpg) | ![](images/process/process_14.jpg) |
-| Early bench tests | Panel unboxed with power and data cables |
+| Early bench tests | HUB75 panel unboxed with power and data cables |
 
 ## 06 — Sensing, two boards and particles (25–30 Nov 2026) → [`hub75-particles/`](../hub75-particles/)
+
+![The finished HUB75 installation](../hub75-particles/images/installation_hero.jpg)
 
 - **Presence instead of a button.** An HC-SR04 ultrasonic sensor measures the visitor's distance; the number is never shown, it is an invisible control signal. A resistor divider protects the ESP32 from the 5 V ECHO line.
 - **Two ESP32s over Wi-Fi/UDP (port 4210).** Sensing and display could be tested separately and placed independently in the space.
@@ -124,11 +126,21 @@ Artistically this was not a one-to-one replacement:
 
 This became the finished midterm version (video in the main README).
 
-## 07 — Back to flip-dot (2 Dec 2026) → [`hardware-notes/brightdot/`](../hardware-notes/brightdot/)
+## 07 — Back to flip-dot with the HatchLab (≈ late Nov 2026)
 
-With a Raspberry Pi Pico-based RS485 board made by a board designer I know, the sign finally displayed text: address `1` (DIP switch 1 on), 9600 baud, font `0xA7`, "HELLO" across the top rows. The last fault was a mis-soldered B wire on the RS485 side.
+The flip-dot research got real physical support from the HatchLab. Robert and Ewan lent me a Raspberry Pi Pico-based RS485 board, and together, by combining their knowledge with what others had published online, we learned much more about the BrightDot sign: for example that it is driven at **24 V**, and how its RS485 interface and DIP-switch address work. [robjen's Bright-Tech-Flip-Dot wiki](https://github.com/robjen/Bright-Tech-Flip-Dot/wiki) was the key reference here.
 
-## 08 — Flip-dot voice: a word from the visitor (Dec 2026 →) → [`flipdot-voice/`](../flipdot-voice/)
+The hard part remained: however much I understood about the sign, I still could not get the Pico board to control it.
+
+## 08 — A weekend with the soldering iron (→ 2 Dec 2026) → [`hardware-notes/brightdot/`](../hardware-notes/brightdot/)
+
+After another weekend of reading, I asked the Pico board's designer for its schematic and, with help from an AI assistant, decided to stop guessing and check every contact point: on the Pico board, on the cable, and on the controller board inside the sign. Which line really reaches the driver? Which pad on the board connects to which pin? Answering that meant soldering, desoldering and re-soldering the connections many times, with about 5–6 hours on the soldering iron and multimeter.
+
+On 2 Dec the sign finally displayed text: address `1` (DIP switch 1 on), 9600 baud, font `0xA7`, "HELLO" across the top rows. The last fault was a mis-soldered B wire on the RS485 side.
+
+The full debugging process is written up in [flipdot-voice/research-process.md](../flipdot-voice/research-process.md); the settings and pinout are in [hardware-notes/brightdot](../hardware-notes/brightdot/).
+
+## 09 — Flip-dot voice: a word from the visitor (Dec 2026 →) → [`flipdot-voice/`](../flipdot-voice/)
 
 My worry: audiences may not understand a poem written purely in code symbols, and distance alone gives them little to say. This version brings back the street poet's exchange:
 
@@ -145,12 +157,3 @@ Input is a phone web page (keyboard dictation) → laptop → Pico over USB. Poe
 3. **Use observable tests.** Power, USB recognition, serial output, alignment and received values each say something different about what works.
 4. **Hardware is not neutral.** Switching from flip-dot to HUB75 changed the work from sound to light; returning to flip-dot changes it again (see [research §2.3](../research/#23-materiality-the-platform-shapes-the-work)).
 5. **Keep unresolved experiments visible.** The failed first flip-dot attempt is the reason the flip-dot version exists.
-
-## Still to document
-
-- [ ] Photo or field note from the street-poet encounter
-- [ ] Exact dates for MAX7219 and p5.js stages (file dates, photo metadata)
-- [ ] Screenshot of the missing serial port; photo of the corrected HUB75 "hello"
-- [ ] Serial logs of UDP sending and receiving
-- [ ] Photos and video of the flip-dot sign showing text (2 Dec)
-- [ ] Visitor tests: do people understand that distance or their word shapes the poem?
