@@ -27,26 +27,31 @@ The earlier versions wrote in code-like fragments (`if near:`, `let d = ~`, `*`,
 
 ### Morse code
 
-I looked at Morse code as a way to write every letter in just two marks. It is a machine language people half-recognise, which suited the project. But Morse letters vary in length (from one to four symbols), so letters need gaps between them to be read correctly. Within five characters, the sign could not show enough of that rhythm for the code to come across, so I did not take it further.
+I looked at Morse code as a way to write every letter in just two marks: a machine language people half-recognise. On the sign, though, a Morse letter is only one to four marks, so each change flipped just four or five discs on a large panel and left the rest of it dark. It did not make use of what the display can do, so I did not take it further.
+
+<img src="images/sign_morse_test.jpg" width="360" alt="Flip-dot sign showing a Morse code test: a few dashes and dots across a mostly dark panel">
+
+*A Morse code test: a few dashes and dots on a mostly dark panel.*
 
 ### Particle states
 
-After the [HUB75 version](../hub75-particles/), I tried to carry its particle idea across: discs scattered like drifting particles before settling into text. Because the controller only accepts text in its fonts, not individual discs, the sign could show only rough, fixed patterns, not the gradual gathering the LED particles had. Controlling single discs would need another way of driving the panel (see [modification-options.md](../hardware-notes/brightdot/modification-options.md)).
+After the [HUB75 version](../hub75-particles/), I tried to carry its particle idea across: a letter breaking apart into scattered discs, like the LED particles drifting away. The sign could jump from a letter to a scatter, but because its controller only accepts text in its own fonts, not individual discs, it could not show the gradual gathering and dispersing that made the particles work. Controlling single discs would need another way of driving the panel (see [modification-options.md](../hardware-notes/brightdot/modification-options.md)).
 
-<img src="images/sign_scatter_test.jpg" width="420" alt="Flip-dot sign showing a scattered pattern of discs">
+![A large letter on the flip-dot sign, then the same panel as a scatter of discs](images/sign_scatter_sequence.jpg)
 
-*A scattered test pattern on the sign during the particle attempt.*
+*The particle attempt: letters on the sign (left) turning into a scatter of discs (right).*
 
 ### Input from a web page
 
-The plan before the sign worked was a web page where visitors would speak or type their word on a phone (see [journey §09](../journey/)). For now the word is typed into the Arduino IDE Serial Monitor, the simplest route to the Pico. The web page is kept as a next step.
+The plan before the sign worked was a Python web page where visitors would speak or type their word on a phone (see [journey §09](../journey/)). For now the word is typed into the Arduino IDE Serial Monitor, the simplest route to the Pico. The web page is kept as a next step.
 
 ### Baconian cipher: the chosen form
 
 The Baconian cipher, devised by Francis Bacon, writes every letter as a group of exactly **five** symbols made from two marks. Here the two marks are `>` and `"`, so `A` becomes `>>>>>`.
 
 - **It fits the sign exactly.** One Baconian letter is five characters, the sign's readable width, so each letter of the poem fills the sign on its own.
-- **Fixed length, no separators.** Unlike Morse, every letter has the same length, so each new screen is one letter and nothing else is needed to read it.
+- **It uses the panel.** Every letter flips a full row of five symbols, far more discs than a Morse letter, so each change is a visible and audible event.
+- **Fixed length, no separators.** Every letter has the same length, so each new screen is one letter and nothing else is needed to read it.
 - **Still decodable.** A viewer sees only a rhythm of marks, but the poem can be recovered, which keeps the gap between machine language and human reading open rather than closed.
 - **It slows reading down.** One letter at a time, with the discs turning between them, gives each letter an audible pause the LED version never had.
 
