@@ -4,6 +4,14 @@ Notes from getting a reclaimed Bright-Tech Developments flip-dot sign (BD20/14, 
 
 > Measured on my own sign. Check yours with a multimeter before connecting anything.
 
+## In this folder
+
+| File | What's in it |
+|---|---|
+| [sign-specs.md](sign-specs.md) | Everything known about the sign: model, boards, power, RS485, DIP switch, fonts, photos |
+| [modification-options.md](modification-options.md) | Three ways to drive it: keep the controller (RS485), drive the 2719PAB boards directly, or build a custom driver |
+| `pico_brightdot_test/` *(to add)* | Minimal test sketch |
+
 ## What worked (2 Dec 2026)
 
 | Setting | Value |
