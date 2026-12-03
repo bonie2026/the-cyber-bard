@@ -16,7 +16,7 @@ The project has been built in three forms. They share the concept but differ in 
 
 | | [1 · p5.js showcase](p5js-showcase/) | [2 · HUB75 particles](hub75-particles/) | [3 · Flip-dot voice](flipdot-voice/) |
 |---|---|---|---|
-| Status | Idea showcase (Oct–Nov 2026) | Complete (PC1 midterm, Nov 2026) | In progress (Dec 2026) |
+| Status | Idea showcase (Oct 2026) | Complete (PC1 midterm, Nov 2026) | In progress (Dec 2026) |
 | Built with | p5.js in the browser, no Arduino IDE | Arduino IDE | Arduino IDE + laptop script |
 | Input | Microphone energy and camera movement | Visitor's distance (ultrasonic sensor) | A word the visitor speaks into a phone |
 | Poem | Two-line code poem picked from the visitor's detected mood | Four pre-written code poems | Rule-based code poem built around the visitor's word |

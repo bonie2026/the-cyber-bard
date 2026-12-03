@@ -13,7 +13,7 @@ How The Cyber-Bard developed, from a street-poet encounter to two working versio
 | ≈ Summer 2026 | Street poet near Tate Modern | Initial inspiration | [research](../research/#1-starting-point-the-street-poet) |
 | ≈ Oct 2026 | Concept: *Terminal Monologue* → the machine-poet | Idea: visitor speaks, machine writes in code | [midterm report](../docs/midterm_report.md), sketches below |
 | Oct 2026 | Arduino + MAX7219 dot matrix | 9 drafts: sound → touch → touch + buzzer; midterm report submitted 23 Oct | [max7219_arduino](max7219_arduino/) · [report](../docs/midterm_report.md) |
-| ≈ Oct–Nov 2026 | p5.js showcase | Mic and camera read the visitor's mood; code poem on a dot grid | [p5js-showcase](../p5js-showcase/) |
+| Oct 2026 (before the report) | p5.js showcase | Mic and camera read the visitor's mood; code poem on a dot grid | [p5js-showcase](../p5js-showcase/) |
 | ≈ Nov 2026 (from reading week) | First flip-dot attempt (Bright-Tech panel bought on eBay) | Over a week of trying: panel powered, but no reliable control | [§04](#04--first-flip-dot-attempt--nov-2026) |
 | 24–25 Nov 2026 | HUB75 + ESP32 as plan B | First display test, "hello" misaligned | [hub75_first_version](hub75_first_version/) |
 | 25–30 Nov 2026 | Ultrasonic sensor, two-ESP32 UDP system, particles | **HUB75 version finished** (PC1 midterm) | [hub75-particles](../hub75-particles/) |
@@ -69,9 +69,19 @@ Wiring: MAX7219 DIN → D11, CS → D10, CLK → D13; touch SIG → D2; buzzer �
 | ![](images/process/process_01.jpg) | ![](images/process/process_05.jpg) |
 | Circuit: Arduino, MAX7219 matrix, touch sensor, buzzer | Draft code with the 8×8 symbol font |
 
-## 03 — p5.js showcase (≈ Oct–Nov 2026) → [`p5js-showcase/`](../p5js-showcase/)
+## 03 — p5.js showcase (Oct 2026, before the midterm report) → [`p5js-showcase/`](../p5js-showcase/)
 
-The first full showcase of the idea, built in p5.js and run in the browser, without the Arduino IDE. The microphone and webcam read the visitor's energy and movement and classify a mood (calm, excited, melancholy); pressing the spacebar writes a two-line code poem from that mood's pool, letter by letter on a 5×5 dot grid, with a synthesised flip-dot click. A projected version tested the scale of the text in a dark room. Each sketch is an iteration; see [`p5js-showcase/`](../p5js-showcase/).
+The first full showcase of the idea, built in p5.js and run in the browser, without the Arduino IDE. The microphone and webcam read the visitor's energy and movement and classify a mood (calm, excited, melancholy); pressing the spacebar writes a two-line code poem from that mood's pool, letter by letter on a 5×5 dot grid, with a synthesised flip-dot click. A projected version tested the scale of the text in a dark room. These sketches were made before the midterm report was submitted, as a quick way to try the whole idea without hardware.
+
+How the sketches changed:
+
+| Sketch | What the machine "says" | What changed and why |
+|---|---|---|
+| [`sketch_3`](../p5js-showcase/sketch_3/) | A three-line status report in capitals: `HUMAN STATE: EXCITED` / `ENERGY SPIKE DETECTED` / `DATA: 0XFACE JOY` | First complete loop: mic energy and webcam motion set a mood, and the visitor's webcam silhouette is drawn in grey dots on the same grid as the text. Readable, but it reads like a diagnostic screen, not a poem. |
+| [`sketch_4`](../p5js-showcase/sketch_4/) | Fragments of Python-like syntax and bare symbols: `if -- > :` / `...` / `== / \` | Moves away from describing the visitor towards the machine "thinking" in its own language. Energy builds up over time and drives a staged cycle, `OBSERVING → ANALYZING → SYNTHESIZING`; lines are centred on the grid; audio switches from p5.sound to the browser's own Web Audio analyser. |
+| [`sketch_5`](../p5js-showcase/sketch_5/) | Short two-line code poems per mood: `for _:` / `{sleep}`, `if true:` / `{jump}` | Poems are kept to 6–8 characters per line so they always fit the grid (a constraint that later matched the flip-dot sign); the visitor presses the spacebar to ask for a poem; letters appear one by one like a typewriter, each with a synthesised flip-dot click (filtered white noise, ≈45 ms). |
+
+Across the three sketches the poem moves from *a report about the human* to *the machine's own short code-language*, and the display moves from a silent screen towards the sound of a mechanical sign: both directions the hardware versions then followed.
 
 ![Projected mock-up of the dot-matrix poem at gallery scale](images/process/process_10.jpg)
 

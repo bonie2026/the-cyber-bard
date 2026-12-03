@@ -1,6 +1,6 @@
 # p5.js showcase
 
-The first full showcase of the idea, built in p5.js and run in the browser, with no Arduino IDE and no microcontroller. A laptop's microphone and webcam stand in for the machine's senses, and the screen (or a projector) stands in for a flip-dot board.
+The first full showcase of the idea, made in Oct 2026 before the midterm report, built in p5.js and run in the browser, with no Arduino IDE and no microcontroller. A laptop's microphone and webcam stand in for the machine's senses, and the screen (or a projector) stands in for a flip-dot board.
 
 ![Projected showcase](../journey/images/process/process_10.jpg)
 
