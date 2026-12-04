@@ -49,6 +49,15 @@ Everything gathered about this sign in one place. Items marked *(to check)* are 
 | 3 | white | **GND**: needed |
 | 4 | red | RS485 **A** |
 
+The grey data cable also holds a dark green wire that is not connected at either end. None of the cable's wires carries power (measured: no voltage).
+
+On the 2716PAC controller, the plug sits next to:
+
+- **U26**, an 8-pin chip that is likely the controller's RS485 transceiver *(to check: part marking)*.
+- **Philips P80C32UBAA**, the controller's main chip: an 80C32 (8051-family) microcontroller.
+
+How the Pico RS485 board connects to this plug: [README § Pico board wiring](README.md#pico-board-wiring-as-wired).
+
 ## Fonts
 
 | Code | Result on this sign |
