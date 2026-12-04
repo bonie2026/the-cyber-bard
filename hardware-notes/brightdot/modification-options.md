@@ -49,9 +49,3 @@ All original electronics are removed except the dot panels. A new board drives e
 - **Cons:** most work and highest risk; requires designing coil drivers and a PCB.
 - **Reference projects:** [Matt's Code](https://mattscode.com/category/flip-dot/) (custom driver electronics for a Bright-Tech sign), [mcer12 / Flippity210](https://github.com/mcer12/Flippity210), [RobsyRocket / Flip-The-Dot](https://github.com/RobsyRocket/Flip-The-Dot), [Lawo 28×16 with FP2800A drivers](https://github.com/RobsyRocket/Lawo-28x16-Flip-Dot-Matrix-with-LED).
 - **Good for:** a long-term, fully custom instrument.
-
-## Choosing
-
-- Want words on the sign this week → **A**.
-- Want pictures and motion, and willing to reverse-engineer → **B**.
-- Want to own the whole design → **C**.
