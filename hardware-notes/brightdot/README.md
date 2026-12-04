@@ -32,6 +32,22 @@ Notes from getting a reclaimed Bright-Tech Developments flip-dot sign (BD20/14, 
 | 3 | white | **GND**: needed, the sign won't respond without a common ground |
 | 4 | red | RS485 **A** |
 
+## Pico board wiring (as wired)
+
+How the Pico RS485 board is connected to the sign's grey data cable. The cable holds five wires: four go to the 4-pin plug above, and a dark green wire is only bundled in, not connected at either end. None of the wires carries power (measured: no voltage), so they are signal lines only.
+
+| Pico RS485 board | Jumper wire | Sign cable wire | Plug pin | Signal |
+|---|---|---|---|---|
+| 8-pin RS485 transceiver, pin 6 | green | red | 4 | RS485 **A** |
+| 8-pin RS485 transceiver, pin 7 | orange | black | 1 | RS485 **B** |
+| GND, through a 1 kΩ resistor | black | white | 3 | **GND** (common ground) |
+| — | — | bare | 2 | shield, not used |
+| — | — | dark green | — | not connected |
+
+- **A and B.** Pin 6 = A and pin 7 = B is the usual pinout of 8-pin RS485 transceivers (MAX485 type). Check the chip marking on your own board before relying on it.
+- **Common ground through 1 kΩ.** The sign only responds with a shared ground. The resistor gives both sides the same reference while limiting any current between the Pico's USB supply and the sign's 24 V supply.
+- **On the sign side,** the plug enters the 2716PAC controller next to U26, an 8-pin chip that is likely the sign's own RS485 transceiver *(to check: part marking)*. See [sign-specs.md](sign-specs.md#communication).
+
 ## Lessons
 
 - **Power is not control.** The sign powered up long before it could be controlled.
