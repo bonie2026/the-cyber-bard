@@ -63,7 +63,7 @@ The Baconian cipher, devised by Francis Bacon, writes every letter as a group of
 ## How it works
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
+%%{init: {"themeVariables": {"fontFamily": "arial", "fontSize": "14px"}, "flowchart": {"htmlLabels": false, "padding": 25}}}%%
 flowchart LR
     A["Laptop<br/>Arduino IDE Serial Monitor<br/>visitor types a word"]
     B["Raspberry Pi Pico on RS485 board<br/>read word over USB<br/>write 3-line poem from the word<br/>encode each letter: 5 × #62; or #34;<br/>send one letter at a time"]
