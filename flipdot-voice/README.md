@@ -62,18 +62,20 @@ The Baconian cipher, devised by Francis Bacon, writes every letter as a group of
 
 ## How it works
 
-```
-Laptop                         Raspberry Pi Pico on RS485 board          Flip-dot sign
-Arduino IDE Serial Monitor ──▶ read word over USB                   ──▶  Bright-Tech BrightDot
-(visitor types a word)         write 3-line poem from the word           original controller
-                               encode each letter → 5 × ( > or " )       RS485, 9600 baud, address 1
-                               send one letter at a time
+```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
+flowchart LR
+    A["Laptop<br/>Arduino IDE Serial Monitor<br/>visitor types a word"]
+    B["Raspberry Pi Pico on RS485 board<br/>read word over USB<br/>write 3-line poem from the word<br/>encode each letter: 5 × #62; or #34;<br/>send one letter at a time"]
+    C["Flip-dot sign<br/>Bright-Tech BrightDot<br/>original controller"]
+    A -->|USB serial| B
+    B -->|"RS485, 9600 baud, address 1"| C
 ```
 
 - **Input:** a word typed into the Serial Monitor.
 - **Poem:** rule-based, built on the Pico, starting with the visitor's word.
 - **Encoding:** Baconian cipher with `>` and `"`.
-- **Output:** the sign keeps its original controller, which takes text over RS485. The Pico RS485 board (lent by the Goldsmiths Computational Arts HatchLab) sits between the laptop and the sign.
+- **Output:** the sign keeps its original controller, which takes text over RS485. The Pico RS485 board (lent by the Goldsmiths Computational Arts HatchLab) sits between the laptop and the sign. Wiring: [Pico board to sign](../hardware-notes/brightdot/README.md#pico-board-wiring-as-wired).
 
 ![Hardware: the sign's controller, the Pico RS485 board, wiring and test messages](images/hardware_collage.jpg)
 
