@@ -2,7 +2,7 @@
 
 A visitor offers a single word. The flip-dot sign answers, disc by disc, with a three-line poem that begins with that word, written in the machine's own language: every letter is turned into a Baconian cipher of five symbols, using only `>` and `"`.
 
-▶️ Video: https://youtu.be/zsbumVk3Xmk
+▶️ Video: https://youtu.be/vLhs4Jy8ZTU 
 
 ![The Bright-Tech flip-dot sign showing one cipher letter](images/sign_cipher_letter.jpg)
 
