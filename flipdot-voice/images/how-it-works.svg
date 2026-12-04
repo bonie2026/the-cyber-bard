@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="190" viewBox="0 0 1120 190">
+  <style>
+    .bg { fill: #ffffff; }
+    .node { fill: #ECECFF; stroke: #9370DB; stroke-width: 1.5; }
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #333333; text-anchor: middle; dominant-baseline: middle; }
+    .title { font-weight: bold; }
+    .edge { stroke: #333333; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+    .label-bg { fill: #ffffff; }
+    .label { font-size: 13px; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1120" height="190" rx="8"/>
+  <rect x="20" y="50" width="250" height="90" rx="4" class="node"/>
+  <text x="145" y="74" class="title">Laptop</text>
+  <text x="145" y="95">Arduino IDE Serial Monitor</text>
+  <text x="145" y="116">visitor types a word</text>
+  <rect x="390" y="20" width="320" height="150" rx="4" class="node"/>
+  <text x="550" y="53" class="title">Raspberry Pi Pico on RS485 board</text>
+  <text x="550" y="74">read word over USB</text>
+  <text x="550" y="95">write 3-line poem from the word</text>
+  <text x="550" y="116">encode each letter: 5 × &gt; or "</text>
+  <text x="550" y="137">send one letter at a time</text>
+  <rect x="900" y="50" width="200" height="90" rx="4" class="node"/>
+  <text x="1000" y="74" class="title">Flip-dot sign</text>
+  <text x="1000" y="95">Bright-Tech BrightDot</text>
+  <text x="1000" y="116">original controller</text>
+  <line x1="270" y1="95" x2="388" y2="95" class="edge"/>
+  <rect x="290" y="70" width="80" height="18" class="label-bg"/>
+  <text x="330" y="79" class="label">USB serial</text>
+  <line x1="710" y1="95" x2="898" y2="95" class="edge"/>
+  <rect x="715" y="58" width="180" height="32" class="label-bg"/>
+  <text x="805" y="66" class="label">RS485, 9600 baud</text>
+  <text x="805" y="82" class="label">address 1</text>
+</svg>
