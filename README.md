@@ -21,7 +21,7 @@ The project has been built in three forms. They share the concept but differ in 
 | | [1 · p5.js showcase](p5js-showcase/) | [2 · HUB75 particles](hub75-particles/) | [3 · Flip-dot voice](flipdot-voice/) |
 |---|---|---|---|
 | Status | Idea showcase (Oct 2026) | Complete (PC1 midterm, Nov 2026) | Working (Dec 2026) |
-| Built with | p5.js in the browser, no Arduino IDE | Arduino IDE | Arduino IDE (Raspberry Pi Pico) |
+| Built with | p5.js | Arduino IDE (ESP32) | Arduino IDE (Raspberry Pi Pico) |
 | Input | Microphone energy and camera movement | Visitor's distance (ultrasonic sensor) | A word the visitor types into the Serial Monitor |
 | Poem | Two-line code poem picked from the visitor's detected mood | Four pre-written code poems | Three-line rule-based poem opening with the visitor's word, encoded in a Baconian cipher of `>` and `"` |
 | Display | Simulated dot-matrix grid on screen or projection | 64 × 32 HUB75 RGB LED matrix | Bright-Tech BrightDot flip-dot sign |
