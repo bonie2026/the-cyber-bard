@@ -63,7 +63,8 @@ How the Pico RS485 board connects to this plug: [README § Pico board wiring](RE
 | Code | Result on this sign |
 |---|---|
 | `0xA7` | About 5 characters ("HELLO"), top rows only |
-| *(others)* | *(to test)* |
+| `0xA2` | 2 characters per line; full height, fills the sign top to bottom with no blank rows |
+| (others) | (to test) |
 
 ## Photos
 
