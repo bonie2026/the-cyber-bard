@@ -62,15 +62,7 @@ The Baconian cipher, devised by Francis Bacon, writes every letter as a group of
 
 ## How it works
 
-```mermaid
-%%{init: {"themeVariables": {"fontFamily": "arial", "fontSize": "14px"}, "flowchart": {"htmlLabels": false, "padding": 25}}}%%
-flowchart LR
-    A["Laptop<br/>Arduino IDE Serial Monitor<br/>visitor types a word"]
-    B["Raspberry Pi Pico on RS485 board<br/>read word over USB<br/>write 3-line poem from the word<br/>encode each letter: 5 × #62; or #34;<br/>send one letter at a time"]
-    C["Flip-dot sign<br/>Bright-Tech BrightDot<br/>original controller"]
-    A -->|USB serial| B
-    B -->|"RS485, 9600 baud, address 1"| C
-```
+![How it works: the laptop sends the visitor's word over USB to the Raspberry Pi Pico on its RS485 board, which writes the poem, encodes each letter and sends it over RS485 (9600 baud, address 1) to the flip-dot sign's original controller](images/how-it-works.svg)
 
 - **Input:** a word typed into the Serial Monitor.
 - **Poem:** rule-based, built on the Pico, starting with the visitor's word.
