@@ -24,6 +24,8 @@ GitHub shows the code but does not run it. To see a sketch working, download the
 
 p5.js 1.9.4 and p5.sound load from a CDN, so an internet connection is needed.
 
+![The Cyber-Bard p5.js sketch running](demo.gif)
+
 ## Files
 
 | Folder | Iteration |
