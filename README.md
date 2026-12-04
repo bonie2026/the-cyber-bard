@@ -2,7 +2,7 @@
 
 A machine-poet that writes short poems in the visual language of code, in response to the person standing in front of it.
 
-▶️ Video documentation (HUB75 version): https://www.youtube.com/watch?v=QXXJXS7oSsI
+▶️ Video documentation (HUB75 version): https://youtu.be/vLhs4Jy8ZTU
 
 ![The Cyber-Bard in three forms: p5.js showcase, HUB75 particles, flip-dot](images/3in1%202.jpg)
 
