@@ -2,7 +2,7 @@
 
 The first full showcase of the idea, made in Oct 2026 before the midterm report, built in p5.js and run in the browser, with no Arduino IDE and no microcontroller. A laptop's microphone and webcam stand in for the machine's senses, and the screen (or a projector) stands in for a flip-dot board.
 
-![Projected showcase](../journey/images/process/process_10.jpg)
+![The Cyber-Bard p5.js sketch running](demo.gif)
 
 ## How it works
 
@@ -23,8 +23,6 @@ Examples from the poem pools (latest sketch):
 GitHub shows the code but does not run it. To see a sketch working, download the repository (or the sketch folder) and open its `index.html` in a browser, or open a sketch's `index.html` in a browser (or paste `sketch.js` into the [p5.js editor](https://editor.p5js.org/)). Click once to start audio, and allow microphone and camera access. In `sketch_5`, press the spacebar to write a poem.
 
 p5.js 1.9.4 and p5.sound load from a CDN, so an internet connection is needed.
-
-![The Cyber-Bard p5.js sketch running](demo.gif)
 
 ## Files
 
